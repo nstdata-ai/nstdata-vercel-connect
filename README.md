@@ -1,32 +1,26 @@
 <p align="center">
-  <img src="./assets/nstdata-mark.png" width="100" height="100" alt="Nstdata">
+  <img src="./assets/nstdata-banner.png" width="960" alt="Nstdata — Power AI Agent with Internet Data">
 </p>
 
 <h1 align="center">Nstdata&nbsp;Crawl × Vercel&nbsp;Connect</h1>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+  Turn web pages into Markdown for search, summaries, and AI apps on Vercel.<br>Vercel Connect manages your API key. Nstdata Crawl extracts the content.
 </p>
 
 <p align="center">
-  <a href="https://www.nstdata.io/scraping">Website</a> ·
-  <a href="https://docs.nstdata.io/docs/crawl">API Docs</a> ·
-  <a href="https://app.nstdata.io/settings/account">Get an API Key</a>
+  <a href="https://app.nstdata.io/settings/account"><img src="./assets/key-en.svg" alt="Get API Key"></a>
+  <a href="https://docs.nstdata.io/docs/crawl"><img src="./assets/docs-en.svg" alt="API Docs"></a>
+  <a href="https://www.nstdata.io/scraping"><img src="./assets/site-en.svg" alt="Website"></a>
 </p>
 
-Turn a web page into Markdown with Nstdata Crawl. This example uses a Vercel project's identity to read a shared API key on the server. It runs locally with Vercel's built-in **API Key** connector. You can get started without a deployment or a branded directory entry.
+<p align="center">
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-**Already have a website on Vercel?** [Add a protected Next.js endpoint and test it in Preview](./examples/nextjs/README.md).
+## 1. Quick start
 
-| Goal | Run in the example directory | Services contacted |
-| --- | --- | --- |
-| Preview the output | `npm run demo` | None. Uses a sample response |
-| Check project access to the key | `npm run check` | Vercel Connect only |
-| Read a live web page | `npm run scrape` | Vercel Connect and Nstdata Crawl |
-
-## 1. Try the offline demo
-
-Use Node.js 24 and npm. Clone this repository or open the extracted ZIP and start at `npm ci`. The offline demo needs no credentials.
+**Try the offline demo** with Node.js 24 and npm. No account or credits required. Already have an app? [Add Crawl to Next.js](./examples/nextjs/README.md).
 
 ```sh
 git clone https://github.com/nstdata-ai/nstdata-vercel-connect.git
@@ -38,6 +32,8 @@ npm run demo
 Look for `# Offline demo`. Once dependencies are installed, the demo and tests work offline. Run `npm test` to check requests and error handling, and `npm run typecheck` to check TypeScript types.
 
 ## 2. Set up a development project and a key
+
+Use Vercel’s built-in **API Key** connector to test locally before deploying.
 
 Sign in from this directory. Select the target team and link a dedicated development project. You can choose an existing project or create an empty one when prompted.
 

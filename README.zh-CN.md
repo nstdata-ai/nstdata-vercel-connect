@@ -1,32 +1,26 @@
 <p align="center">
-  <img src="./assets/nstdata-mark.png" width="100" height="100" alt="Nstdata">
+  <img src="./assets/nstdata-banner.png" width="960" alt="Nstdata — Power AI Agent with Internet Data">
 </p>
 
 <h1 align="center">Nstdata&nbsp;Crawl × Vercel&nbsp;Connect</h1>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>简体中文</strong>
+  在 Vercel 应用中把网页转成 Markdown，用于搜索、摘要和 AI 问答。<br>由 Vercel Connect 管理密钥，Nstdata Crawl 负责采集正文。
 </p>
 
 <p align="center">
-  <a href="https://www.nstdata.io/scraping">官网</a> ·
-  <a href="https://docs.nstdata.io/docs/crawl">API 文档</a> ·
-  <a href="https://app.nstdata.io/settings/account">获取 API Key</a>
+  <a href="https://app.nstdata.io/settings/account"><img src="./assets/key-zh.svg" alt="获取 API Key"></a>
+  <a href="https://docs.nstdata.io/docs/crawl"><img src="./assets/docs-zh.svg" alt="API 文档"></a>
+  <a href="https://www.nstdata.io/scraping"><img src="./assets/site-zh.svg" alt="官网"></a>
 </p>
 
-用 Vercel 项目的身份读取 Nstdata API Key，把一个网页转成 Markdown。本文使用 Vercel 内置的 **API Key** 连接器，在本机运行 Node.js 脚本。无需部署网站，也无需在目录里搜索 Nstdata。
+<p align="center">
+  <a href="./README.md">English</a> · <strong>简体中文</strong>
+</p>
 
-**已有部署在 Vercel 上的网站？** [为 Next.js 添加受保护的采集接口，在 Preview 中测试](./examples/nextjs/README.zh-CN.md)。
+## 1. 快速开始
 
-| 想做什么 | 在示例目录运行 | 会访问哪些服务 |
-| --- | --- | --- |
-| 先看输出格式 | `npm run demo` | 本地模拟，使用示例正文 |
-| 确认项目能取到密钥 | `npm run check` | 仅 Vercel Connect |
-| 采集一个真实网页 | `npm run scrape` | Vercel Connect 和 Nstdata Crawl |
-
-## 1. 在本机试跑
-
-使用 Node.js 24 和 npm。按下方命令克隆仓库。如果已下载 ZIP，进入解压后的项目目录，从 `npm ci` 开始即可。离线演示无需账号或密钥。
+**先看采集效果**　使用 Node.js 24 和 npm 运行离线示例，无需登录或消耗额度。已有网站可直接查看 [Next.js 接入教程](./examples/nextjs/README.zh-CN.md)。
 
 ```sh
 git clone https://github.com/nstdata-ai/nstdata-vercel-connect.git
@@ -38,6 +32,8 @@ npm run demo
 看到 `# Offline demo` 即可。安装依赖后，演示和测试都可以离线运行。可运行 `npm test` 检查请求和异常处理，运行 `npm run typecheck` 检查 TypeScript 类型。
 
 ## 2. 准备开发项目和密钥
+
+下面使用 Vercel 内置的 **API Key** 连接器。可以先在本机验证，无需部署网站。
 
 在这个目录登录 Vercel，选择目标团队，再关联一个独立的开发项目。已有项目可直接选择，也可按提示新建空项目。
 
