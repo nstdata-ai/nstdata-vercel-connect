@@ -1,8 +1,18 @@
-<p align="center"><img src="./assets/nstdata.svg" width="72" alt="Nstdata"></p>
+<p align="center">
+  <img src="./assets/nstdata-mark.png" width="100" height="100" alt="Nstdata">
+</p>
 
-# Nstdata Crawl × Vercel Connect
+<h1 align="center">Nstdata&nbsp;Crawl × Vercel&nbsp;Connect</h1>
 
-[English](./README.md) · [简体中文](./README.zh-CN.md)
+<p align="center">
+  <a href="./README.md">English</a> · <strong>简体中文</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.nstdata.io/scraping">官网</a> ·
+  <a href="https://docs.nstdata.io/docs/crawl">API 文档</a> ·
+  <a href="https://app.nstdata.io/settings/account">获取 API Key</a>
+</p>
 
 用 Vercel 项目的身份读取 Nstdata API Key，把一个网页转成 Markdown。本文使用 Vercel 内置的 **API Key** 连接器，在本机运行 Node.js 脚本。无需部署网站，也无需在目录里搜索 Nstdata。
 

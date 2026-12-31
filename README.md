@@ -1,8 +1,18 @@
-<p align="center"><img src="./assets/nstdata.svg" width="72" alt="Nstdata"></p>
+<p align="center">
+  <img src="./assets/nstdata-mark.png" width="100" height="100" alt="Nstdata">
+</p>
 
-# Nstdata Crawl × Vercel Connect
+<h1 align="center">Nstdata&nbsp;Crawl × Vercel&nbsp;Connect</h1>
 
-[English](./README.md) · [简体中文](./README.zh-CN.md)
+<p align="center">
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <a href="https://www.nstdata.io/scraping">Website</a> ·
+  <a href="https://docs.nstdata.io/docs/crawl">API Docs</a> ·
+  <a href="https://app.nstdata.io/settings/account">Get an API Key</a>
+</p>
 
 Turn a web page into Markdown with Nstdata Crawl. This example uses a Vercel project's identity to read a shared API key on the server. It runs locally with Vercel's built-in **API Key** connector. You can get started without a deployment or a branded directory entry.
 
