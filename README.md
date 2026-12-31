@@ -18,6 +18,9 @@
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
+> [!NOTE]
+> The official Nstdata Crawl connector is **under review by Vercel**. You can connect now using the generic **API Key** connector under **Connect → Browse Connectors**. We’ll update this guide once the official connector is listed.
+
 ## 1. Quick start
 
 **Try the offline demo** with Node.js 24 and npm. No account or credits required. Already have an app? [Add Crawl to Next.js](./examples/nextjs/README.md).

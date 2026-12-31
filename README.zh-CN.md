@@ -18,6 +18,9 @@
   <a href="./README.md">English</a> · <strong>简体中文</strong>
 </p>
 
+> [!NOTE]
+> **Vercel 正在审核 Nstdata Crawl 官方连接器。** 你可以先在 **Connect → Browse Connectors** 中选择通用 **API Key** 连接器，按下方步骤接入。官方连接器上架后，我们会更新本教程。
+
 ## 1. 快速开始
 
 **先看采集效果**　使用 Node.js 24 和 npm 运行离线示例，无需登录或消耗额度。已有网站可直接查看 [Next.js 接入教程](./examples/nextjs/README.zh-CN.md)。
