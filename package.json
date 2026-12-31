@@ -1,0 +1,23 @@
+{
+  "name": "nstdata-vercel-connect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read a web page as Markdown with Nstdata Crawl and Vercel Connect.",
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "demo": "node --import ./test/transport.mjs src/cli.mts scrape",
+    "check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local src/cli.mts check",
+    "scrape": "node --env-file-if-exists=.env --env-file-if-exists=.env.local src/cli.mts scrape",
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nstdata-ai/crawl": "2.0.1",
+    "@vercel/connect": "3.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}
